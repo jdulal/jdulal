@@ -1,16 +1,16 @@
-
 <!-- ================= PROFILE HEADER ================= -->
 
 <div align="center">
 
-# Jagadishwor Dulal
+# Jagdishw@r Dulal
 
-### Software Developer | Technology Enthusiast | Problem Solver
+### Senior Software Developer | AI & Full-Stack Architect | Microsoft Certified Professional
 
-Building practical digital solutions through clean code, thoughtful engineering, and technology.
+Building secure enterprise systems for the Government of Nepal alongside AI-powered platforms, Python backends, scalable databases, and modern Next.js & Electron applications.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-jdulal.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://jdulal.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-jdulal.com.np-7C3AED?style=for-the-badge&logo=vercel&logoColor=white)](https://jdulal.com.np)
 [![GitHub](https://img.shields.io/badge/GitHub-jdulal-181717?style=for-the-badge&logo=github)](https://github.com/jdulal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jagadishwor--dulal-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/jagadishwor-dulal)
 
 📍 Kathmandu, Nepal 🇳🇵
 
@@ -20,43 +20,51 @@ Building practical digital solutions through clean code, thoughtful engineering,
 
 ## 👨‍💻 About Me
 
-Hello! I'm **Jagadishwor Dulal**, a software developer and technologist based in Kathmandu, Nepal.
+Hello! I'm **Jagdishw@r Dulal**, a **Microsoft Certified Professional** and Senior Software Developer with **20+ years of experience** serving the **Government of Nepal** to fulfill organizational IT scope.
 
-I currently contribute to digital initiatives with the Government of Nepal. I enjoy developing robust applications, building useful systems, solving technical challenges, and exploring modern software engineering practices.
-
-- 💻 Interested in software development and digital transformation.
-- 🚀 Building practical applications and developer tools.
-- 🧠 Exploring modern technologies and engineering workflows.
-- 🌱 Continuously learning and improving my skills.
+- 🏛️ Serving the Government of Nepal with secure, maintainable enterprise web and database systems.
+- 🤖 Building **AI-powered platforms**, **Python** automation pipelines, and **Next.js / Electron** applications.
+- 🗄️ Designing relational database architectures across **MySQL, PostgreSQL, SQLite, SQL Server, and Oracle**.
+- 🎨 Crafting responsive, accessible UX/UI and rigorous automated QA/testing workflows.
 - 🇳🇵 Based in Kathmandu, Nepal.
 
 ---
 
 ## 🛠️ Technology Stack
 
-### Programming Languages
-
+### Languages & AI
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,bash" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,php,cs,bash" />
 </p>
 
-### Backend & Development
-
+### Frameworks & Desktop
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,express,laravel,electron,tailwind" />
 </p>
 
 ### Databases
-
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb" />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite" />
 </p>
 
 ### Tools & Platforms
-
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
 </p>
+
+---
+
+## 🚀 Portfolio Highlights
+
+Explore all **17+ featured projects** with interactive screenshots at **[jdulal.com.np](https://jdulal.com.np/#projects)**:
+
+- **Hotel Mountain** — Turnkey Next.js boutique hospitality & direct-booking platform
+- **TheMarket & KhullaBazar & SajhaBazar & MeroBazar** — Multi-vendor e-commerce OS & verified classifieds marketplaces
+- **JobHunt Hub** — AI-powered dual-mode job & freelance marketplace
+- **SkillGrow LMS** — Bilingual (EN/NP) exam-prep LMS with encrypted video streaming
+- **JD Studio & Canvix** — AI video automation (Electron) & open-source collaborative design studio
+- **PulseWatch & WorldWideView & SkyTrack Pro** — Desktop uptime/link-risk monitor, 3D geospatial intelligence, and ADS-B flight radar
+- **Sabari Enterprises, Vedic Jyotish, TraceFind Nepal, Kantipur Properties & Cell Site Tracker**
 
 ---
 
@@ -90,16 +98,13 @@ I currently contribute to digital initiatives with the Government of Nepal. I en
 
 ---
 
-## 🌐 Let's Connect
+## 🌐 Connect
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Website-Visit_Portfolio-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jdulal.vercel.app)
-[![GitHub](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github)](https://github.com/jdulal)
-
-**Thanks for visiting my profile!**
-
-⭐ Feel free to explore my repositories and connect with me.
+[![Portfolio](https://img.shields.io/badge/Website-jdulal.com.np-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://jdulal.com.np)
+[![GitHub](https://img.shields.io/badge/GitHub-jdulal-181717?style=for-the-badge&logo=github)](https://github.com/jdulal)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-jagadishwor--dulal-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/jagadishwor-dulal)
 
 </div>
 
@@ -107,6 +112,6 @@ I currently contribute to digital initiatives with the Government of Nepal. I en
 
 <div align="center">
 
-<sub>Designed with ❤️ by Jagadishwor Dulal | Kathmandu, Nepal 🇳🇵</sub>
+<sub>Designed with ❤️ by Jagdishw@r Dulal | Kathmandu, Nepal 🇳🇵</sub>
 
 </div>
